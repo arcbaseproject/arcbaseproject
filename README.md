@@ -1,105 +1,71 @@
-<div align="center">
+<div align="center"><pre>
+   _____  ______    ____     ____     __  ___   _____ 
+  / ___/ /_  __/   / __ \   / __ \   /  |/  /  /__  / 
+  \__ \   / /     / / / /  / /_/ /  / /|_/ /     / /  
+ ___/ /  / /     / /_/ /  / _, _/  / /  / /     / /__ 
+/____/   /_/      \____/   /_/ |_|   /_/  /_/     /____/ 
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=stormz&fontSize=64&fontColor=e6edf3&animation=fadeIn&fontAlignY=36&desc=systems%20%C2%B7%20compilers%20%C2%B7%20small%20sharp%20tools&descSize=16&descAlignY=56&descColor=8b949e" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a8edea,50:9bb8ff,100:c3a6ff&height=180&section=header&text=stormz&fontSize=64&fontColor=1f2328&animation=fadeIn&fontAlignY=36&desc=systems%20%C2%B7%20compilers%20%C2%B7%20small%20sharp%20tools&descSize=16&descAlignY=56&descColor=57606a" alt="stormz" />
-</picture>
+      small software. full control.
+</pre><a href="mailto:stormz5m@proton.me"><img src="https://cdn.simpleicons.org/protonmail/8b949e" width="16" height="16" alt="Proton Mail" /></a>   <a href="mailto:stormz5m@proton.me">email</a>    /    <a href="https://github.com/stormz?tab=repositories"><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub" /></a>   <a href="https://github.com/stormz?tab=repositories">repositories</a>
+</div>whoami
+I'm into the parts of computing that usually get hidden behind an interface: kernels, syscalls, compositors, compilers, runtimes, and the code that turns a keypress into a pixel.
 
-<a href="mailto:stormz5m@proton.me"><img src="https://img.shields.io/badge/email-stormz5m@proton.me-6E56CF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=stormz&style=for-the-badge&color=6E56CF&label=visitors" alt="Profile views" />
+I like small programs, readable source, and systems I can take apart without fighting layers of abstraction. If there's a simpler way to build something, I want to find it.
+uname -a (more or less)
+os          Arch Linux
+shell       yash
+workspace   window managers > desktop environments
+languages   C / Zig / Go / Rust
+interests   Linux / BSD / Wayland / X11 / compilers / browsers
+approach    read source -> break things -> understand -> rebuild
+ls /usr/bin
+<div align="center"><sub>languages</sub>
 
-</div>
 
----
 
-I write software and take it apart to see what it does. Most of my time goes to the layers people skip: allocators, syscalls, parsers, the code between a keypress and a pixel.
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="32" height="32" alt="C" title="C" />  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zig/zig-original.svg" width="32" height="32" alt="Zig" title="Zig" />  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" width="32" height="32" alt="Go" title="Go" />  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="32" height="32" alt="Rust" title="Rust" />  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python" />  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" title="TypeScript" />
 
-Right now: systems programming in Zig and Go, language models, and building tools from scratch so I own the whole stack.
 
-<br />
 
-<div align="center">
+<sub>systems & tools</sub>
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=stormz&show_icons=true&hide_border=true&theme=transparent&title_color=6E56CF&icon_color=6E56CF&text_color=8b949e&include_all_commits=true" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=stormz&layout=compact&hide_border=true&theme=transparent&title_color=6E56CF&text_color=8b949e&langs_count=8" alt="Top languages" />
 
-</div>
 
-<br />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="32" height="32" alt="Linux" title="Linux" />  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/archlinux/archlinux-original.svg" width="32" height="32" alt="Arch Linux" title="Arch Linux" />  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/freebsd/freebsd-original.svg" width="32" height="32" alt="FreeBSD" title="FreeBSD" />  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neovim/neovim-original.svg" width="32" height="32" alt="Neovim" title="Neovim" />  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="32" height="32" alt="Git" title="Git" />  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" title="Docker" />
+</div>/dev/curiosity
+Window managers & suckless software
+Minimal desktops, tiny compositors, dwm, dwl, and how little you actually need to run a modern machine.
 
-## Toolbox
+Operating systems
+Linux internals, BSD, init systems, libc, boot processes, and distributions built around different ideas of what a system should be.
 
-<div align="center">
+Languages & tools
+Compilers, parsers, memory management, fast CLIs, and developer tools that don't require a framework to say hello.
 
-<img src="https://skillicons.dev/icons?i=zig,go,rust,c,python,ts&theme=dark" alt="Languages" />
-<br />
-<img src="https://skillicons.dev/icons?i=svelte,react,tailwind,linux,neovim,docker,git,postgres&theme=dark" alt="Tools" />
+Browsers & rendering
+WebKit, Servo, lightweight browsers, and the difficult parts of making the web work without shipping an entire operating system alongside it.
 
-</div>
+Model internals
+Tokenizers, inference, and runtime performance. More interested in how things execute than what the hype says they can do.
+cat principles.txt
+01  Prefer source code over mystery.
+02  Keep dependencies intentional.
+03  Configuration should be understandable.
+04  A small tool that works beats a large tool that almost works.
+05  Complexity has to earn its place.
+ls ~/projects
+Expect low-level experiments, command-line utilities, desktop tinkering, and unfinished ideas that taught me something useful. The interesting part is usually in the source.
+<div align="center"><sub>have a patch, a bug, or an interesting systems problem?</sub>
 
-<br />
-
-## What I'm into
-
-<details>
-<summary><b>Systems &amp; operating systems</b></summary>
-<br />
-
-Memory layout, schedulers, and the parts of a kernel you only understand after breaking one. I read source before docs, and I keep a copy of the Linux tree around for arguments.
-
-</details>
-
-<details>
-<summary><b>AI and language models</b></summary>
-<br />
-
-Inference, tokenizers, and what a model does when you take the framework away. Less prompt engineering, more matrix math and cache misses.
-
-</details>
-
-<details>
-<summary><b>Developer tools</b></summary>
-<br />
-
-CLIs that start in under 50ms, editors that get out of the way, and build systems that tell you why they failed. If a tool needs a wiki page to explain its config, it lost.
-
-</details>
-
-<details>
-<summary><b>Linux &amp; open source</b></summary>
-<br />
-
-Arch on the daily driver. I file the bug, then send the patch.
-
-</details>
-
-<br />
-
-## How I build
-
-I pick projects where I can hold the whole stack in my head. Frameworks hide the interesting part, so I reach for the standard library first and add a dependency only when writing it myself would waste a week.
-
-My repos hold finished tools, half-finished experiments, and whatever I broke last weekend. Dig around.
-
-<br />
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=stormz&hide_border=true&bg_color=00000000&color=6E56CF&line=6E56CF&point=8b949e&area=true" alt="Contribution graph" width="95%" />
-
-</div>
-
-<br />
-
-## Say hi
-
-Bug reports, patches, and arguments about tabs go to **[stormz5m@proton.me](mailto:stormz5m@proton.me)**.
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c3a6ff,50:9bb8ff,100:a8edea&height=110&section=footer" alt="" />
-</picture>
-
+<a href="mailto:stormz5m@proton.me">stormz5m@proton.me</a>
 </div>
