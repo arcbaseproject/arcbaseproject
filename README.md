@@ -208,16 +208,18 @@ Low-level experiments, CLI utilities, desktop tinkering, and half-built ideas I 
 
 </details>
 
-<details>
-<summary><code>$ git log --graph</code> <sub>watch the snake eat my commits</sub></summary>
 <br />
+
+<div align="center">
+
+<sub><code>$ git log --graph</code> &nbsp;watch the snake eat my commits</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arcbaseproject/arcbaseproject/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/arcbaseproject/arcbaseproject/output/snake.svg" alt="Contribution graph with a snake eating the squares" />
+  <img src="https://raw.githubusercontent.com/arcbaseproject/arcbaseproject/output/snake.svg" width="100%" alt="Contribution graph with a snake eating the squares" />
 </picture>
 
-</details>
+</div>
 
 <br />
 
