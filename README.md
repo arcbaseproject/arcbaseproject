@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/boot.svg" width="820" alt="Terminal booting: STORMZ ASCII logo, 'small software. full control.', and systemd-style status lines" />
+<img src="boot.svg" width="820" alt="Terminal booting: STORMZ ASCII logo, 'small software. full control.', and runit boot lines" />
 
 <br />
 
@@ -16,7 +16,7 @@
 
 <a href="mailto:stormz5m@proton.me"><img src="https://cdn.simpleicons.org/protonmail/8b949e" width="16" height="16" alt="Proton Mail" /></a>&nbsp; <a href="mailto:stormz5m@proton.me">email</a>
 &nbsp;&nbsp;/&nbsp;&nbsp;
-<a href="https://github.com/stormz?tab=repositories"><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub" /></a>&nbsp; <a href="https://github.com/stormz?tab=repositories">repositories</a>
+<a href="https://github.com/arcbaseproject?tab=repositories"><img src="https://cdn.simpleicons.org/github/8b949e" width="16" height="16" alt="GitHub" /></a>&nbsp; <a href="https://github.com/arcbaseproject?tab=repositories">repositories</a>
 
 </div>
 
@@ -41,7 +41,7 @@ I like small programs and source I can read in one sitting. Give me a system I c
 <br />
 
 ```yaml
-os:         Arch Linux
+os:         Void Linux
 shell:      yash
 workspace:  window managers over desktop environments
 languages:  C, Zig, Go, Rust
@@ -68,7 +68,7 @@ approach:   read the source, break it, understand it, rebuild it
 
 <br /><br /><sub>systems &amp; tools</sub><br /><br />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="36" height="36" alt="Linux" title="Linux" />&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/archlinux/archlinux-original.svg" width="36" height="36" alt="Arch Linux" title="Arch Linux" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/voidlinux/478061" width="36" height="36" alt="Void Linux" title="Void Linux" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/freebsd/freebsd-original.svg" width="36" height="36" alt="FreeBSD" title="FreeBSD" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neovim/neovim-original.svg" width="36" height="36" alt="Neovim" title="Neovim" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="36" height="36" alt="Git" title="Git" />&nbsp;&nbsp;
@@ -202,8 +202,8 @@ Low-level experiments, CLI utilities, desktop tinkering, and half-built ideas I 
 
 <div align="center">
 <br />
-<img src="https://github-readme-stats.vercel.app/api?username=stormz&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&hide_rank=true" height="150" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=stormz&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="150" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=arcbaseproject&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&hide_rank=true" height="150" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arcbaseproject&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="150" alt="Top languages" />
 </div>
 
 </details>
@@ -213,8 +213,8 @@ Low-level experiments, CLI utilities, desktop tinkering, and half-built ideas I 
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stormz/stormz/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/stormz/stormz/output/snake.svg" alt="Contribution graph with a snake eating the squares" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arcbaseproject/arcbaseproject/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/arcbaseproject/arcbaseproject/output/snake.svg" alt="Contribution graph with a snake eating the squares" />
 </picture>
 
 </details>
